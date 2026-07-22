@@ -161,7 +161,11 @@ INSERT INTO historial_salarios (id_empleado, id_departamento, salario, fecha_efe
 (4, 3, 4900, '2025-04-01', 'AJUSTE'),
 (8, 5, 5300, '2025-06-01', 'AJUSTE'),
 (13, 2, 5750, '2025-06-01', 'AJUSTE'),
-(25, 3, 6100, '2025-07-01', 'AJUSTE');
+(25, 3, 6100, '2025-07-01', 'AJUSTE'),
+(10, 1, 3950, '2025-09-01', 'AJUSTE'),
+(30, 1, 3950, '2025-10-01', 'AJUSTE'),
+(21, 1, 4800, '2025-08-01', 'AJUSTE'),
+(1, 1, 4800, '2026-02-01', 'AJUSTE');
 
 -- Jefaturas de departamento 
 
